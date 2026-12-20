@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REDMESA POST — Canyon Mail Run</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body { margin: 0; height: 100vh; display: grid; place-items: center; background: #050e17; overflow: hidden }
+    canvas { width: min(100vw, 177.77778vh); height: auto; display: block; touch-action: none; user-select: none }
+    #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720" aria-label="RedMesa Post flight game. Enter to fly, arrow keys to steer, P for controls."></canvas>
+  <div id="status" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
